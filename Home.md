@@ -9,6 +9,9 @@ The final evolution came in 1994 in the form of the 200LX. Project Felix added I
 # Development & Reference
 
 * [[MIX Power C]]
+* [The HP 95LX SDK](https://github.com/95lx/hp95dev) - with annotations by [@ishotjr](https://github.com/ishotjr)
+
+<!--
 
 # Hardware
 
@@ -21,3 +24,5 @@ The final evolution came in 1994 in the form of the 200LX. Project Felix added I
 # Resources
 
 * [TODO](TODO)
+
+-->
