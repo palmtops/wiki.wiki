@@ -8,7 +8,7 @@ The final evolution came in 1994 in the form of the 200LX. Project Felix added I
 
 # Development & Reference
 
-* [TODO](TODO)
+* [[MIX Power C]]
 
 # Hardware
 
